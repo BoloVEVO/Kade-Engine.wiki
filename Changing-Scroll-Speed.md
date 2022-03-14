@@ -3,7 +3,7 @@
 ### For Lua:
 Once you have made your modchart.lua at your song's json folder 
 <br>You can make scroll Speed changes through this function:
-<br>`setScrollSpeed(v:Float,t:Float,e:String)`.
+<br>`changeScrollSpeed(v:Float,t:Float,e:String)`.
 
 <br>`v` is the number to multiplicate your scroll Speed to increase or decrease it.
 <br>`t` is the time to take to scrollSpeed to change.
