@@ -1,0 +1,1 @@
+Use `setScrollSpeed(v:Float)` where v is the number the scrollSpeed will be set.
