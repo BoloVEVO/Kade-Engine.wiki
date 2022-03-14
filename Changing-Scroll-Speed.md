@@ -15,6 +15,6 @@ Once you have made your modchart.lua at your song's json folder
 
 ### For source code:
 <br>Do the same steps like in LUA in PlayState.hx.
-**If you want to modify scrollSpeed directly:**
+<br>**If you want to modify scrollSpeed directly:**
 <br>Edit scrollSpeed var in PlayState.hx
 Messing with this shit you can do cool modchart effects or crashing the fucking game.
