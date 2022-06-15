@@ -1,0 +1,1 @@
+In the results screen at the end of the song, you will see at the bottom your rates timing. At the end of this text it will be a score validation word.
