@@ -1,5 +1,3 @@
-# Polymod
-
 ***
 ## Before reading
 Kade Engine uses polymod features to install mods in Kade Engine but is very outdated.
