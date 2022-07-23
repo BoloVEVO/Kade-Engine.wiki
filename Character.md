@@ -53,8 +53,9 @@ From here onwards this guide will be teaching the meaning of the things inside t
 ```
   Specifiy your character asset type with:
  <br>`PackerAtlas` (ex: Spirit)
- <br>`TextureAtlas` (ex: Sakuroma, from vs Retro 1.1).
-  If your character uses SparrowAtlas Frames (png and xml), you can skip this step.
+ <br>`TextureAtlas` (ex: Sakuroma, from vs Retro 1.1)
+ <br>If your character uses **SparrowAtlas Frames (png and xml)**, you can skip this step.
+
 ---
 ```
 "startingAnim": "idle"
