@@ -64,9 +64,6 @@ Inside this file we define our mod info.
 
 And that's it, if you did every step correctly the modpack was succesfully created and pushed to executable.
 
-https://user-images.githubusercontent.com/88955176/180598045-a1522c21-6ac3-47a0-8b0a-137bcce36a1b.mp4
-
-
 ***
 
 
