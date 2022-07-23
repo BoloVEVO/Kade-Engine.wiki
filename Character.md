@@ -47,7 +47,15 @@ From here onwards this guide will be teaching the meaning of the things inside t
   as an example `"#ffffff"`, this will make your character's health bar white
 
 ---
+## **FOR CHARACTERS WHICH DON'T USE SPARROWATLAS FRAMES!**
+```  
+"AtlasType": "PackerAtlas"
+```
+  Specifiy your character asset type with:
+ <br>`PackerAtlas` (ex: Spirit)
+ <br>`TextureAtlas` (ex: Sakuroma, from vs Retro 1.1).
 
+---
 ```
 "startingAnim": "idle"
 ```
