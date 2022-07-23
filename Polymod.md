@@ -66,7 +66,10 @@ And that's it, if you did every step correctly the modpack was succesfully creat
 
 
 
-https://user-images.githubusercontent.com/88955176/180597894-b7198950-3c87-4f9e-bfb9-fddfd10dafb1.mp4
+
+https://user-images.githubusercontent.com/88955176/180598045-a1522c21-6ac3-47a0-8b0a-137bcce36a1b.mp4
+
+
 
 
 ## LIMITATIONS
