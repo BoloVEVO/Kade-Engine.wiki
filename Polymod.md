@@ -2,6 +2,8 @@
 Kade Engine uses polymod features to install mods in Kade Engine but is very outdated.
 <br> For now polymod just let you to install new Characters and Songs.
 
+This tutorial only works in latest branch of the fork. So please don't download the 1.4.2 release, download and compile the stable branch instead!
+
 ## Formatting
 First we need to know how to build a mod in polymod format.
 
@@ -68,9 +70,9 @@ And that's it, if you did every step correctly the modpack was succesfully creat
 
 
 ## LIMITATIONS
-You can only add songs that has FNF difficulties (easy, normal and hard). If the song doesn't have original difficulties, freeplay won't detect the song and game will crash.
+You can only add songs to freeplay and not weeks (for Story Mode). 
 
-**TODO:** Custom song difficulties support.
+**TODO:** Week jsons support and Stage hscript for softcoding.
 
 
 
